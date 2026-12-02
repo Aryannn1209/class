@@ -1,0 +1,420 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aryan Sah | Portfolio</title>
+    <link rel="stylesheet" href="style.css">|
+    <style>
+*  {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: white;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background: #111c33;
+    padding: 20px 8%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 28px;
+}
+
+.logo span {
+    color: #38bdf8;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #38bdf8;
+}
+
+/* Hero Section */
+.hero {
+    min-height: 85vh;
+    padding: 60px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.hero-text {
+    max-width: 550px;
+    animation: fadeIn 1.5s ease;
+}
+
+.intro {
+    color: #38bdf8;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 60px);
+    margin: 10px 0;
+}
+
+.hero h2 {
+    font-size: 25px;
+}
+
+.animated-text {
+    color: #38bdf8;
+    animation: colorChange 3s infinite alternate;
+}
+
+.hero-text p {
+    margin: 20px 0;
+    color: #cbd5e1;
+}
+
+/* Profile Image Placeholder */
+.hero-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile-circle {
+    width: 270px;
+    height: 270px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #38bdf8, #6366f1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 75px;
+    font-weight: bold;
+    box-shadow: 0 0 35px #38bdf855;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    padding: 12px 28px;
+    background: #38bdf8;
+    color: #0f172a;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: translateY(-5px);
+}
+
+/* Common Section */
+.section {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 32px;
+    margin-bottom: 35px;
+    color: #38bdf8;
+}
+
+/* About */
+.about-text {
+    max-width: 750px;
+    margin: auto;
+    color: #cbd5e1;
+}
+
+/* Skills Grid */
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.skill-card {
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    background: #0284c7;
+    transform: translateY(-8px);
+}
+
+/* Projects Grid */
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.project-card {
+    background: #1e293b;
+    padding: 30px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.project-card h3 {
+    color: #38bdf8;
+    margin-bottom: 15px;
+}
+
+.project-card p {
+    color: #cbd5e1;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px #00000055;
+}
+
+/* Contact */
+#contact p {
+    margin: 12px 0;
+}
+
+/* Footer */
+footer {
+    background: #111c33;
+    text-align: center;
+    padding: 20px;
+    color: #cbd5e1;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes colorChange {
+    from {
+        color: #38bdf8;
+    }
+
+    to {
+        color: #a78bfa;
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding-top: 50px;
+    }
+
+    .profile-circle {
+        width: 200px;
+        height: 200px;
+        font-size: 55px;
+    }
+
+    .skills-container,
+    .projects-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+
+    .skills-container,
+    .projects-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+    </style>
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Aryan<span>.</span></h2>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-text">
+            <p class="intro">HELLO, I'M</p>
+
+            <h1>Aryan Sah</h1>
+
+            <h2>
+                I'm a <span class="animated-text">CSE AIML Student</span>
+            </h2>
+
+            <p>
+                I am a first-year B.Tech CSE AIML student
+                interested in programming, technology,
+                artificial intelligence and web development.
+            </p>
+
+            <a href="#contact" class="btn">Contact Me</a>
+        </div>
+
+        <div class="hero-image">
+            <div class="profile-circle">AS</div>
+        </div>
+
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+
+        <h2 class="section-title">About Me</h2>
+
+        <p class="about-text">
+            My name is Aryan Sah. I am pursuing B.Tech in
+            Computer Science and Engineering with
+            Artificial Intelligence and Machine Learning.
+
+            I enjoy learning new technologies, solving
+            programming problems and developing projects.
+            My goal is to improve my technical knowledge
+            and become a skilled software developer.
+        </p>
+
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="skills">
+
+        <h2 class="section-title">My Skills</h2>
+
+        <div class="skills-container">
+
+            <div class="skill-card">HTML5</div>
+            <div class="skill-card">CSS3</div>
+            <div class="skill-card">Python</div>
+            <div class="skill-card">C Programming</div>
+            <div class="skill-card">Git & GitHub</div>
+            <div class="skill-card">Problem Solving</div>
+
+        </div>
+
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+
+        <h2 class="section-title">My Projects</h2>
+
+        <div class="projects-container">
+
+            <div class="project-card">
+                <h3>Student Management System</h3>
+                <p>
+                    A Python-based project used to add,
+                    view, update and delete student records.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <h3>AquaGuard IoT</h3>
+                <p>
+                    An IoT-based water quality monitoring
+                    project using sensors and an ESP32
+                    microcontroller.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <h3>Personal Portfolio</h3>
+                <p>
+                    A responsive website developed using
+                    HTML and CSS to display my skills,
+                    projects and personal information.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+
+        <h2 class="section-title">Contact Me</h2>
+
+        <p>Email: aryansah@example.com</p>
+        <p>Location: India</p>
+
+        <a href="mailto:aryansah@example.com" class="btn">
+            Send Email
+        </a>
+
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>© 2026 Aryan Sah. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
+
+
